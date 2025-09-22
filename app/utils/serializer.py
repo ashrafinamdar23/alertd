@@ -1,0 +1,22 @@
+def serialize_alert(alert):
+    return {
+        "id": alert.id,
+        "customer": alert.customer,
+        "cluster": alert.cluster,
+        "network_element": alert.network_element,
+        "product": alert.product,
+        "application": alert.application,
+        "component": alert.component,
+        "alert_type": alert.alert_type,
+        "alert_name": alert.alert_name,
+        "alert_description": alert.alert_description,
+        "alert_url": alert.alert_url,
+        "alert_tags": alert.alert_tags,
+        "alert_netime": alert.alert_netime,
+        "severity": alert.severity,
+        "source": alert.source,
+        "status": alert.status,
+        "incident_id": alert.incident_id,
+        "reason": alert.reason,
+        "timestamp": alert.timestamp.isoformat() if alert.timestamp else None,
+    }

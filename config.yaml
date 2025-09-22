@@ -1,0 +1,31 @@
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+database:
+  type: "mysql"               # or "postgres"
+  host: "localhost"
+  port: 3306
+  user: "root"
+  password: "Secret1.0"
+  name: "ceventops_dev"
+
+logging:
+  level: "DEBUG" # DEBUG, INFO, WARNING, ERROR
+  console_log: true
+  db_log: true
+
+
+jwt:
+  secret_key: "e8b1e4a3b8d9c7f6a5b4c3d2e1f0a9b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f2"
+  algorithm: "HS256"
+  access_token_expire_minutes: 60
+
+scheduler:
+  alert_processing_interval: 60
+  alert_queue_maxsize: 1000
+
+
+alert_queue:
+  max_concurrent_tasks: 10
+  processing_timeout: 5

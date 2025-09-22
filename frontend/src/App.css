@@ -1,0 +1,80 @@
+/* Let the app span full width; don't center everything globally */
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;          /* you can keep 0; add page padding on <main> instead */
+  text-align: initial; /* stop centering all text */
+}
+
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+
+/* Keep form labels and inputs left-aligned inside Bootstrap modals */
+.modal-content .form-label,
+.modal-content label {
+  text-align: left !important;
+}
+
+.modal-content .form-control,
+.modal-content input,
+.modal-content textarea,
+.modal-content select {
+  text-align: left !important;
+}
+
+/* if any row/col was centered by a parent, reset it */
+.modal-content .row,
+.modal-content [class*="col-"] {
+  text-align: left !important;
+}
+
+
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+/* ✅ Custom Drawer Width Class for Bootstrap Offcanvas */
+.offcanvas-halfwidth {
+  width: 50% !important;
+  max-width: none !important;
+}
+
+@media (max-width: 768px) {
+  .offcanvas-halfwidth {
+    width: 100% !important;
+  }
+}

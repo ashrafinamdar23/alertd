@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+*.env
+
+# macOS / Linux system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+
+# Test & coverage artifacts
+htmlcov/
+.coverage
+.tox/
+.nox/
+.pytest_cache/
+.cache/
+
+# MyPy / Lint
+.mypy_cache/
+ruff_cache/
+
+# DB + storage (optional)
+*.sqlite3
+*.db
+
+# Compiled static files
+staticfiles/
+
+# FastAPI auto reload cache
+.reload/
+
+# Pydantic compiled schema
+*.pyd
